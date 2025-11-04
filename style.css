@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #F9FAFB;
+}
+
+header {
+    height: 4.25rem;
+}
+
+.appDemo h1,
+.appDemo p,
+.appDemo button {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.appDemo {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 3.75rem 10% 3.75rem 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3.75rem;
+    background-image: linear-gradient(to top, #FFD730 0%, #FFFFFF 70%);
+}
+
+.appDemo .content {
+    height: 17.5rem;
+    width: 50.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.appDemo .content h1 {
+    width: 100%;
+    font-weight: 400;
+    font-size: 3rem;
+    line-height: 3.125rem;
+    color: #000000;
+}
+
+.appDemo .content h1 span {
+    font-weight: 700;
+    color: #000000;
+}
+
+.appDemo .content p {
+    width: 40rem;
+    font-size: 1.25rem;
+    color: #000000;
+}
+
+.appDemo .content button {
+    width: 12rem;
+    height: 3.125rem;
+    background-color: #F0500A;
+    border: none;
+    border-radius: 0.375rem;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.appDemo .demo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.appDemo .demo .demo_svg {
+    width: 100%;
+    height: auto;
+}
+
+
+
+
+.outer-circle-pulse {
+    /* Lớp áp dụng cho vòng lan tỏa */
+    animation: circle-pulse-out 1.5s infinite;
+
+    /* Lấy tọa độ tâm chính xác từ thẻ <g> cha */
+    transform-origin: var(--origin-x) var(--origin-y);
+}
+
+@keyframes circle-pulse-out {
+    0% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+
+    100% {
+        /* Nở to gấp 3.5 lần, mờ dần và biến mất */
+        transform: scale(3.5);
+        opacity: 0;
+    }
+}
