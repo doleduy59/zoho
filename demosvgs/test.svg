@@ -1,0 +1,46 @@
+<svg width="1304" height="718" viewBox="0 0 1304 718" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="81" y="26.8543" width="22" height="21.8114" rx="10.9057" fill="white" />
+    <rect x="81.5" y="27.3543" width="21" height="21" rx="2.5" stroke="#F0500A" />
+    <rect x="90.9995" y="32.8543" width="2" height="10" fill="#F0500A" />
+    <rect x="86.9995" y="38.8543" width="2" height="10" transform="rotate(-90 86.9995 38.8543)" fill="#F0500A" />
+    <g filter="url(#filter0_d_98_3486)">
+        <g clip-path="url(#clip0_98_3486)">
+            <rect x="12" y="10" width="1280" height="694" rx="8" fill="#EDF1F8" />
+            <g clip-path="url(#clip1_98_3486)">
+                <mask id="path-6-outside-1_98_3486" maskUnits="userSpaceOnUse" x="12" y="10" width="57" height="700"
+                    fill="black">
+                    <rect fill="white" x="12" y="10" width="57" height="700" />
+                    <path d="M12 10H68V710H12V10Z" />
+                </mask>
+                <path d="M12 10H68V710H12V10Z" fill="white" />
+            </g>
+            <path d="M68 10H67V710H68H69V10H68Z" fill="#EDEFEF" mask="url(#path-6-outside-1_98_3486)" />
+        </g>
+    </g>
+    <rect x="16" y="10" width="48" height="47.5886" rx="6" fill="white" />
+    <rect x="16" y="212.251" width="48" height="47.5886" rx="4" fill="white" />
+    <rect x="16" y="113.109" width="48" height="47.5886" rx="4" fill="white" />
+    <rect x="16" y="63.5371" width="48" height="47.5886" rx="4" fill="white" />
+    <rect x="16" y="162.68" width="48" height="47.5886" rx="4" fill="white" />
+
+    <defs>
+        <filter id="filter0_d_98_3486" x="0" y="0" width="1304" height="718" filterUnits="userSpaceOnUse"
+            color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix" />
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                result="hardAlpha" />
+            <feOffset dy="2" />
+            <feGaussianBlur stdDeviation="6" />
+            <feComposite in2="hardAlpha" operator="out" />
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.16 0" />
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_98_3486" />
+            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_98_3486" result="shape" />
+        </filter>
+        <clipPath id="clip0_98_3486">
+            <rect x="12" y="10" width="1280" height="694" rx="8" fill="white" />
+        </clipPath>
+        <clipPath id="clip1_98_3486">
+            <path d="M12 10H68V710H12V10Z" fill="white" />
+        </clipPath>
+    </defs>
+</svg>
